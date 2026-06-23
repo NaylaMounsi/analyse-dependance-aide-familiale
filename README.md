@@ -57,7 +57,7 @@ Les données HID étant multi-modules, une étape d’appariement des données a
 
 -  L'aide au personnes en pertes d'autonomie est dispensée essentiellement par leurs enfants ou leur conjoint
 
-![graph](images/lien_avec_aidé.png)
+![graph](images/lien_avec_aide.png)
 
 </details>
 
