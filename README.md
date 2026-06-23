@@ -25,7 +25,7 @@ Les données HID étant multi-modules, une étape d’appariement des données a
 
 ## Etapes de l'étude  
 ### 1. Analyse descriptive
-* Typologie de l’aide (professionnelle vs informelle) 
+* Typologie de l’aide (professionnelle vs informelle)
 * Profil des aidants
 * Modalités de l'aide familiale
 * Répartition socio-économique des différentes formes d'aides
@@ -39,11 +39,37 @@ Les données HID étant multi-modules, une étape d’appariement des données a
   - contexte socio-économique familiale
 
 ## Principaux résultats descriptifs
-* **Poids de la famille** : 68% de l’aide totale est informelle
-  
+
+<details>
+<summary> Une aide informelle très majoritaire face à la dépendance</summary>
+
+- 68 % de l’aide totale est informelle  
+
+![graph](images/type_d'aide.png)
+
+</details>
+
 * **Une aide genrée** : 65% de l’aide est assurée par des femmes
 * **Proximité affective et quotidienne** : plus de 80% des aidants assurent un soutien quotidien
-* **Inégalités sociales** : L’aide informelle est plus forte chez les ouvriers que chez les cadres.
+ 
+<details>
+<summary>Aide informelle conditionnée par des liens affectifs forts</summary>
+
+-  L'aide au personnes en pertes d'autonomie est dispensée essentiellement par leurs enfants ou leur conjoint
+
+![graph](images/lien_avec_aidé.png)
+
+</details>
+
+<details>
+<summary>Inégalités sociales</summary>
+
+-  L’aide informelle est plus forte dans les milieux les moins favorisés.
+
+![graph](images/aide_famille_csp.png)
+
+</details>
+
 * **Barrière financière dans les milieux modestes** : le recours à l'aide professionelle est plus élevé dans les milieux aisés.
 ## Résultats économétriques clés
 * **Effet "fille"** : La présence d’une fille dans une famille augmente de 14% les odds pour une personne dépendante de recevoir une aide.
