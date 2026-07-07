@@ -10,7 +10,7 @@ Dans ce contexte, cette étude vise à :
 
 ### Source de données et intérêt temporel :
 Source : Enquête Handicaps-Incapacités-Dépendance (HID) – INSEE (2001)
->Intérêt temporel : L’année de l’enquête marque la fin du solde excédentaire de la Sécurité Sociale permettant de de vérifier si la place centrale des aidants familiaux, comme on la connait aujourd’hui, est imputable à un retrait de la protection sociale (relation de substitution).
+>Intérêt temporel : L’année de l’enquête marque la fin du solde excédentaire de la Sécurité Sociale permettant de vérifier si la place centrale des aidants familiaux dans la dépendance, telle qu'on la connait aujourd’hui, est imputable à un retrait de la protection sociale (relation de substitution).
 * Échantillon : 15 446 individus 
 * Population étudiée : personnes adultes en situation de dépendance ou handicap 
 * Variable d’intérêt : aide régulière dispensée par un proche aidant pour les activités de la vie quotidienne
