@@ -72,7 +72,7 @@ Les données HID étant multi-modules, une étape d’appariement des données a
 
 * **Barrière financière dans les milieux modestes** : le recours à l'aide professionelle est plus élevé dans les milieux aisés.
 ## Résultats économétriques clés
-* **Effet "fille"** : La présence d’une fille dans une famille augmente de 14% les odds pour une personne dépendante de recevoir une aide.
+* **Effet "fille"** : La présence d’une fille dans une famille augmente de 14% les odds de recevoir une aide chez les personnes en siuation de dépendance.
 * **Hétérogénéité sociale** : L’intensité de l’aide familiale deux fois plus élevée chez les ouvriers que chez les cadres.
 * **Complémentarité aide publique/privée** : Les aides publiques sont associées positivement à l’aide familiale (logique de synergie plutôt que substitution)
 
