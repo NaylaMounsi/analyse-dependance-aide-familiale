@@ -15,7 +15,7 @@ Source : Enquête Handicaps-Incapacités-Dépendance (HID) – INSEE (2001)
 * Population étudiée : personnes adultes en situation de dépendance ou handicap 
 * Variable d’intérêt : aide régulière dispensée par un proche aidant pour les activités de la vie quotidienne
 ---
-## Traitement des données (Stata) 
+## Traitement des données
 Les données HID étant multi-modules, une étape d’appariement des données a été réalisée :
 * Sélection des variables pertinentes (modules individuels, aides, allocations, logement, aidants)
 * Restructuration des données "ménage" en base individuelle unique (via le chef du ménage/répondant principal)
