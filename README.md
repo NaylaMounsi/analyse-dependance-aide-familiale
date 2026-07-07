@@ -18,10 +18,10 @@ Source : Enquête Handicaps-Incapacités-Dépendance (HID) – INSEE (2001)
 ## Traitement des données (Stata) 
 Les données HID étant multi-modules, une étape d’appariement des données a été réalisée :
 * Sélection des variables pertinentes (modules individuels, aides, allocations, logement, aidants)
-* Restructuration des données en base individuelle unique (via le chef du ménage/répondant principal)
+* Restructuration des données "ménage" en base individuelle unique (via le chef du ménage/répondant principal)
 * Fusion des modules via identifiant unique (numhid) 
 * Construction de la base finale d’analyse 
-* Appariement des individus dépendants et de leurs proches aidants (relation type 1:n)
+* Appariement des individus dépendants et de leurs proches aidants
 
 ## Etapes de l'étude  
 ### 1. Analyse descriptive
