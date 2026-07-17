@@ -5,12 +5,12 @@ La mise en place de la Sécurité Sociale a instauré une solidarité collective
 Cependant, le vieillissement de la population et l’amplification des situations de dépendance révèlent les limites des dispositifs publics et réinterrogent la place de la solidarité familiale. L’aide familiale apparaît comme un facteur essentiel au maintien à domicile et au bien-être des plus vulnérables.
 
 Dans ce contexte, cette étude vise à : 
-*	Identifier les modalités de l’aide familiale en santé et dans le soutien des plus fragiles
+*	Identifier les modalités de l’aide informelle familiale dans le domaine de la santé et du soutien aux personnes les plus fragiles
 * Analyser les déterminants de cette aide informelle en situation de dépendance.
 
 ### Source de données et intérêt temporel :
 Source : Enquête Handicaps-Incapacités-Dépendance (HID) – INSEE (2001)
->Intérêt temporel : L’année de l’enquête marque la fin du solde excédentaire de la Sécurité Sociale permettant de vérifier si la place centrale des aidants familiaux dans la dépendance, telle qu'on la connait aujourd’hui, est imputable à un retrait de la protection sociale (relation de substitution).
+>Intérêt temporel : L’année de l’enquête marque la fin du solde excédentaire de la Sécurité Sociale permettant de vérifier si la place centrale des aidants familiaux dans la prise en charge de la dépendance, telle qu'on la connaît aujourd’hui, est imputable à un retrait de la protection sociale (relation de substitution).
 * Échantillon : 15 446 individus 
 * Population étudiée : personnes adultes en situation de dépendance ou handicap 
 * Variable d’intérêt : aide régulière dispensée par un proche aidant pour les activités de la vie quotidienne
@@ -70,9 +70,9 @@ Les données HID étant multi-modules, une étape d’appariement des données a
 
 </details>
 
-* **Barrière financière dans les milieux modestes** : le recours à l'aide professionelle est plus élevé dans les milieux aisés.
+* **Contraintes financières dans les milieux modestes** : le recours à l'aide professionnelle est plus élevé dans les milieux aisés.
 ## Résultats économétriques clés
-* **Effet "fille"** : La présence d’une fille dans une famille augmente de 14% les odds de recevoir une aide chez les personnes en siuation de dépendance.
+* **Effet "fille"** : La présence d’une fille dans une famille augmente de 14% les chances de recevoir une aide chez les personnes en situation de dépendance.
 * **Hétérogénéité sociale** : L’intensité de l’aide familiale deux fois plus élevée chez les ouvriers que chez les cadres.
 * **Complémentarité aide publique/privée** : Les aides publiques sont associées positivement à l’aide familiale (logique de synergie plutôt que substitution)
 
