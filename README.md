@@ -86,3 +86,6 @@ Ce travail met en évidence :
 
 ## Code
 [Script_aidant_dependance.do](./Script_aidant_dependance.do)
+
+## Rapport écrit
+**[Lire ou télécharger le rapport complet (PDF)](./Rapport_écrit_aide_familiale_dependance_N.mounsi.pdf)**
